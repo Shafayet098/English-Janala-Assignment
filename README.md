@@ -22,56 +22,56 @@ https://openapi.programming-hero.com/api/words/all
 # Requirements 
 
 ### Navbar
-- [ ] Create a navbar with a logo and brand name on the left
-- [ ] Create three buttons with icons: FAQ, Learn, and Logout
-- [ ] when clicking the FAQ button user will jump to the FAQ section 
-- [ ] when clicking the Learn button user will jump to the Vocabulary section 
-- [ ] Navbar will be fixed at the top with a bottom border
+<!-- - [ ] Create a navbar with a logo and brand name on the left -->
+<!-- - [ ] Create three buttons with icons: FAQ, Learn, and Logout -->
+<!-- - [ ] when clicking the FAQ button user will jump to the FAQ section  -->
+<!-- - [ ] when clicking the Learn button user will jump to the Vocabulary section  -->
+<!-- - [ ] Navbar will be fixed at the top with a bottom border -->
 
 ### Banner
-- [ ] Create a banner with a title and paragraph along with a login form on the left as Figma
-- [ ] image on the right as Figma
-- [ ] Align elements as per the Figma design
+<!-- - [ ] Create a banner with a title and paragraph along with a login form on the left as Figma -->
+<!-- - [ ] image on the right as Figma -->
+<!-- - [ ] Align elements as per the Figma design -->
 
 ### FAQ Section
-- [ ] Create an FAQ section containing Following  questions and answers as Figma
-  - [ ] the difference between `var`, `let`, and `const`
-  - [ ] the difference between `map()`, `forEach()`, and `filter()`
-  - [ ] explain arrow functions and how they are different from regular functions
-  - [ ] how JavaScript Promises work
-  - [ ] how closures work in JavaScript
+<!-- - [ ] Create an FAQ section containing Following  questions and answers as Figma -->
+  <!-- - [ ] the difference between `var`, `let`, and `const` -->
+  <!-- - [ ] the difference between `map()`, `forEach()`, and `filter()` -->
+  <!-- - [ ] explain arrow functions and how they are different from regular functions -->
+  <!-- - [ ] how JavaScript Promises work -->
+  <!-- - [ ] how closures work in JavaScript -->
 
 ### Footer
-- [ ] Create a footer that includes the logo and social icons as per Figma
+<!-- - [ ] Create a footer that includes the logo and social icons as per Figma -->
 - [ ] redirect users to his social profiles in a new Tab when clicking on social icons
 
 ### Vocabulary Section
-- [ ] Show a center-aligned heading as Figma
+<!-- - [ ] Show a center-aligned heading as Figma
+--- -->
+<!-- - [ ] Create dynamically generated buttons from **API-01** for each lesson -->
+<!-- - [ ] Lesson Buttons will be displayed on page load
+--- -->
+<!-- - [ ] Show a default text that will be displayed in the Vocabulary section initially -->
+<!-- - [ ] on Clicking a Specific Lesson Button  Load All the words from  **API-02**  -->
+<!-- - [ ] Display all words for a selected lesson in a card format, showing: -->
+  <!-- - [ ] Word -->
+  <!-- - [ ] Word meaning & pronunciation -->
+  <!-- - [ ] Two buttons with relevant icons as per Figma -->
 ---
-- [ ] Create dynamically generated buttons from **API-01** for each lesson
-- [ ] Lesson Buttons will be displayed on page load
+<!-- - [ ] Show ***No Word Found** message  if no words exist for a lesson -->
 ---
-- [ ] Show a default text that will be displayed in the Vocabulary section initially
-- [ ] on Clicking a Specific Lesson Button  Load All the words from  **API-02** 
-- [ ] Display all words for a selected lesson in a card format, showing:
-  - [ ] Word
-  - [ ] Word meaning & pronunciation
-  - [ ] Two buttons with relevant icons as per Figma
----
-- [ ] Show ***No Word Found** message  if no words exist for a lesson
----
-- [ ] Create functionality to highlight the active lesson button
+<!-- - [ ] Create functionality to highlight the active lesson button -->
 ---
 
 
 ### Vocabulary Details
-- [ ] Create functionality to open a modal when clicking the details icon
-- [ ] Data will be load from **API-03**
-- [ ] modal will  displays:
-  - [ ] Word with pronunciation
-  - [ ] Example sentence
-  - [ ] Synonyms
-  - [ ] A "Complete Learning" button to close the modal
+<!-- - [ ] Create functionality to open a modal when clicking the details icon -->
+<!-- - [ ] Data will be load from **API-03** -->
+<!-- - [ ] modal will  displays: -->
+  <!-- - [ ] Word with pronunciation -->
+  <!-- - [ ] Example sentence -->
+  <!-- - [ ] Synonyms -->
+  <!-- - [ ] A "Complete Learning" button to close the modal -->
 
 
 ## Challenge Requirements
